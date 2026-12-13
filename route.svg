@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 208" width="1080" height="208" role="img" aria-labelledby="title">
+  <title id="title">Hccfly · AI Agents &amp; Travel</title>
+  <style>
+    .paper { fill: #f7f6f1 }
+    .ink { fill: #191d23 }
+    .contour { stroke: #d9d9ce }
+    .accent { fill: #e75023 }
+    .route { stroke: #e75023 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #171c22 }
+      .ink { fill: #f7f6f1 }
+      .contour { stroke: #333d46 }
+      .accent { fill: #ff8057 }
+      .route { stroke: #ff8057 }
+    }
+  </style>
+  <defs>
+    <path id="ridge" d="M-332 7C-323 -65 -235 -50 -211 -126S-93 -170 -36 -141S46 -162 125 -110S275 -103 281 -35S186 6 163 73S72 101 13 135S-124 139 -137 94S-334 96 -332 7Z"/>
+  </defs>
+  <rect class="paper" width="1080" height="208" rx="12"/>
+  <g class="contour" fill="none" transform="translate(962 182) rotate(-26)" stroke-width="1.3">
+    <use xlink:href="#ridge" transform="scale(.18)"/>
+    <use xlink:href="#ridge" transform="scale(.26)"/>
+    <use xlink:href="#ridge" transform="scale(.34)"/>
+    <use xlink:href="#ridge" transform="scale(.42)"/>
+    <use xlink:href="#ridge" transform="scale(.50)"/>
+    <use xlink:href="#ridge" transform="scale(.58)"/>
+    <use xlink:href="#ridge" transform="scale(.66)"/>
+    <use xlink:href="#ridge" transform="scale(.74)"/>
+    <use xlink:href="#ridge" transform="scale(.82)"/>
+    <use xlink:href="#ridge" transform="scale(.90)"/>
+    <use xlink:href="#ridge" transform="scale(.98)"/>
+    <use xlink:href="#ridge" transform="scale(1.06)"/>
+    <use xlink:href="#ridge" transform="scale(1.14)"/>
+    <use xlink:href="#ridge" transform="scale(1.22)"/>
+    <use xlink:href="#ridge" transform="scale(1.30)"/>
+    <use xlink:href="#ridge" transform="scale(1.38)"/>
+    <use xlink:href="#ridge" transform="scale(1.46)"/>
+    <use xlink:href="#ridge" transform="scale(1.54)"/>
+    <use xlink:href="#ridge" transform="scale(1.62)"/>
+  </g>
+  <g class="ink">
+    <text x="44" y="121" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="110" letter-spacing="-6">Hccfly</text>
+    <text x="51" y="168" font-family="Consolas, Liberation Mono, monospace" font-size="20" font-weight="bold" letter-spacing="3">AI AGENTS &amp; TRAVEL</text>
+  </g>
+  <path class="route" d="M342 113C446 121 460 34 562 56C642 73 653 170 735 154C809 140 816 88 920 73" fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 9"/>
+  <circle class="accent" cx="342" cy="113" r="10"/>
+  <g class="paper route" stroke-width="4">
+    <circle cx="562" cy="56" r="7"/>
+    <circle cx="735" cy="154" r="7"/>
+  </g>
+  <g transform="translate(926 68) rotate(-10)">
+    <path class="ink" d="M0 -27L95 0L0 29L14 4Z"/>
+    <path class="paper" d="M0 -27L95 0L14 4Z"/>
+    <path class="accent" d="M-8 -31L95 0L12 -1Z"/>
+    <path class="accent" d="M-6 35L95 0L18 10Z"/>
+  </g>
+</svg>
