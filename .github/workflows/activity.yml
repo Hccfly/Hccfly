@@ -1,0 +1,30 @@
+name: Refresh public activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    if: github.repository == 'Hccfly/Hccfly' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read public repositories and refresh README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/activity.py
+      - name: Publish changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Public activity is up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public project activity" -- README.md
+          git push origin HEAD:main
