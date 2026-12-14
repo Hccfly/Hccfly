@@ -36,9 +36,9 @@ backend:  [FastAPI, SQLite, SSE]
 
 最近推送的项目 · 默认分支最新提交
 
+- `2026-12-14` [rsi-agent-self-evolution](https://github.com/Hccfly/rsi-agent-self-evolution) · [更新 Hermes 与 OpenClaw 的自进化机制，厘清 RSI 判据](https://github.com/Hccfly/rsi-agent-self-evolution/commit/7db60150b358955a812aca799da6307ebe5978b2)
 - `2026-11-24` [RepoPilot](https://github.com/Hccfly/RepoPilot) · [容忍模型输出的截断与错误 hunk 计数](https://github.com/Hccfly/RepoPilot/commit/91f2c91d8fb37d2d573c6d6b9d248a1cb0bc6670)
 - `2026-11-20` [ScenicPilot](https://github.com/Hccfly/ScenicPilot) · [keep API contract tests off the local .env model settings](https://github.com/Hccfly/ScenicPilot/commit/2f5489e1cfebc3eb53442b4614668f67d96832b6)
-- `2026-11-19` [rsi-agent-self-evolution](https://github.com/Hccfly/rsi-agent-self-evolution) · [RSI 的三条判据 —— Agent 自进化能力拆解框架](https://github.com/Hccfly/rsi-agent-self-evolution/commit/c9ec6405c31fe4a468698d027e4d70a1ef5d996f)
 <!-- public-activity:end -->
 
 ## 📬 Get in Touch
